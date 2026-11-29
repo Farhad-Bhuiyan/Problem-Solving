@@ -1,49 +1,98 @@
-💻 Problem Solving Journey
+# 💻 Competitive Programming & Problem Solving
 
-Welcome to my Competitive Programming repository! 🚀 This repository contains my solutions to various algorithmic and data structure problems from multiple online judges and programming contests.
+Welcome to my **Problem-Solving Repository!**
 
-I regularly practice problem solving to strengthen my understanding of algorithms, improve logical thinking, and enhance coding efficiency.
+This repository contains my solutions to algorithmic and data structure problems from various online judges, coding platforms, and programming contests.
 
-🌐 Platforms
+I regularly practice competitive programming to strengthen my problem-solving skills, improve logical thinking, develop algorithmic knowledge, and write efficient code.
 
-I actively solve problems on:Codeforces CodeChef LeetCode AtCoder 
-📚 Topics Covered 
-Arrays & Strings
-Binary Search 
-Sorting Techniques 
-Greedy Algorithms 
-Dynamic Programming 
-Graph Theory 
-Trees & Recursion 
-Number Theory 
-Bit Manipulation 
-STL & Data Structures 
+## 🌐 Online Judges & Platforms
 
-🛠️ Language 
-C++ 
+I actively practice and solve problems on the following platforms:
 
-📂 Repository Structure 
+- [Codeforces](https://codeforces.com/)
+- [CodeChef](https://www.codechef.com/)
+- [LeetCode](https://leetcode.com/)
+- [AtCoder](https://atcoder.jp/)
 
-📦 Problem-Solving 
-┣ 📂 Codeforces 
-┣ 📂 CodeChef 
-┣ 📂 AtCoder 
-┣ 📂 LeetCode 
-┗ 📜 README.md 
+## 📚 Topics Covered
 
-🎯 Goals Solve problems consistently Improve algorithmic thinking Participate in contests regularly Learn advanced data structures & algorithms Become better at competitive programming every day 📈 Current Focus
+My problem-solving journey covers various Data Structures and Algorithms (DSA) topics.
 
-✔️ Contest Participation 
-✔️ Consistent Practice 
-✔️ Learning New Problem-Solving Patterns 
-✔️ Improving Speed & Accuracy
+- Arrays & Strings
+- Binary Search
+- Sorting Algorithms
+- Greedy Algorithms
+- Dynamic Programming
+- Graph Theory
+- Trees & Recursion
+- Number Theory
+- Bit Manipulation
+- STL (Standard Template Library)
+- Data Structures
 
-🚀 Why This Repository?
+## 🛠️ Programming Language
+
+- **C++**
+
+I primarily use C++ for competitive programming because of its performance, flexibility, and powerful Standard Template Library (STL).
+
+## 📂 Repository Structure
+
+Solutions are organized according to their respective online judges and platforms.
+
+```text
+Problem-Solving/
+│
+├── Codeforces/
+│
+├── CodeChef/
+│
+├── AtCoder/
+│
+├── LeetCode/
+│
+└── README.md
+```
+
+## 🎯 My Goals
+
+- Maintain a consistent problem-solving routine.
+- Improve algorithmic thinking and logical reasoning.
+- Participate in more programming contests.
+- Learn advanced data structures and algorithms.
+- Improve coding speed, accuracy, and efficiency.
+- Prepare for competitive programming challenges.
+
+## 📈 Current Focus
+
+- Consistent problem-solving practice.
+- Regular contest participation.
+- Learning new algorithmic patterns.
+- Improving implementation skills.
+- Strengthening Data Structures and Algorithms fundamentals.
+
+## 🚀 Why This Repository?
 
 This repository serves as:
 
-A collection of my solved problems A personal coding archive A way to track my competitive programming journey A source for revision and learning 🤝 Connect With Me My GitHub Profile LinkedIn ⭐ “Consistency beats intensity.”
+- A personal archive of solved programming problems.
+- A record of my competitive programming journey.
+- A resource for revising algorithms and problem-solving techniques.
+- A way to track my learning progress over time.
+- A collection of solutions that I can revisit and improve.
 
-If you like this repository, feel free to give it a star ⭐
+## 🤝 Connect With Me
 
-Repository: Problem-Solving Repository
+I'm always interested in connecting with fellow programmers, competitive programmers, and software developers.
+
+- **GitHub:** [Your GitHub Profile](https://github.com/Farhad-Bhuiyan)
+- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/md-farhad-a5410a397/)
+
+---
+
+⭐ If you find this repository useful, consider giving it a star!
+
+**"Consistency beats intensity. Keep learning, keep solving, keep improving."**
+
+*Happy Coding! 🚀*
