@@ -10,10 +10,10 @@ I regularly practice competitive programming to strengthen my problem-solving sk
 
 I actively practice and solve problems on the following platforms:
 
-- [Codeforces](https://codeforces.com/)
-- [CodeChef](https://www.codechef.com/)
-- [LeetCode](https://leetcode.com/)
-- [AtCoder](https://atcoder.jp/)
+- [Codeforces](https://codeforces.com/profile/Md..Farhad)
+- [CodeChef](https://www.codechef.com/users/farhad_bhuiyan)
+- [LeetCode](https://leetcode.com/u/Farhad_Bhuiyan/)
+- [AtCoder](https://atcoder.jp/users/Farhad_Bhuiyan)
 
 ## 📚 Topics Covered
 
